@@ -1,0 +1,23 @@
+export const indianCities = [
+    "Mumbai", "Delhi", "Bengaluru", "Ahmedabad", "Hyderabad", "Chennai", "Kolkata", "Pune",
+    "Jaipur", "Surat", "Lucknow", "Kanpur", "Nagpur", "Patna", "Indore", "Thane", "Bhopal",
+    "Visakhapatnam", "Vadodara", "Firozabad", "Ludhiana", "Rajkot", "Agra", "Siliguri",
+    "Nashik", "Faridabad", "Patiala", "Meerut", "Kalyan-Dombivali", "Vasai-Virar", "Varanasi",
+    "Srinagar", "Dhanbad", "Jodhpur", "Amritsar", "Raipur", "Allahabad", "Coimbatore",
+    "Jabalpur", "Gwalior", "Vijayawada", "Madurai", "Guwahati", "Chandigarh", "Hubli-Dharwad",
+    "Amroha", "Moradabad", "Gurgaon", "Aligarh", "Solapur", "Ranchi", "Jalandhar", "Tiruchirappalli",
+    "Bhubaneswar", "Salem", "Warangal", "Mira-Bhayandar", "Thiruvananthapuram", "Bhiwandi",
+    "Saharanpur", "Guntur", "Amravati", "Bikaner", "Noida", "Jamshedpur", "Bhilai Nagar",
+    "Cuttack", "Kochi", "Udaipur", "Bhavnagar", "Dehradun", "Asansol", "Nanded-Waghala",
+    "Ajmer", "Jamnagar", "Ujjain", "Sangli", "Loni", "Jhansi", "Pondicherry", "Nellore",
+    "Jammu", "Belagavi", "Raurkela", "Mangaluru", "Tirunelveli", "Malegaon", "Gaya",
+    "Tiruppur", "Davanagere", "Kozhikode", "Akola", "Kurnool", "Bokaro Steel City",
+    "Rajahmundry", "Ballari", "Agartala", "Bhagalpur", "Latur", "Dhule", "Rohtak", "Korba",
+    "Bhilwara", "Brahmapur", "Mysore", "Muzaffarpur", "Ahmednagar", "Kollam", "Raghunathganj",
+    "Bilaspur", "Shahjahanpur", "Thrissur", "Alwar", "Kakinada", "Nizamabad", "Sagar",
+    "Tumkur", "Hisar", "Roorkee", "Panipat", "Darbhanga", "Kharagpur", "Aizawl", "Ichalkaranji",
+    "Tirupati", "Karnal", "Bathinda", "Rampur", "Shivamogga", "Ratlam", "Modinagar", "Durg",
+    "Shillong", "Imphal", "Hapur", "Anantapur", "Arrah", "Karimnagar", "Parbhani", "Etawah",
+    "Bharatpur", "Begusarai", "New Delhi", "Gandhidham", "Bardhaman", "Katihar", "Nagercoil",
+    "Munger", "Panchkula", "Bhiwani", "Porbandar", "Palakkad", "Kanyakumari", "Shimla", "Gangtok"
+].sort().map((name, index) => ({ city_id: index + 1000, city_name: name }));
