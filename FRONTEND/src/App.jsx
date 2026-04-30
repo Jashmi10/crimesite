@@ -17,7 +17,7 @@ function App() {
   
   useEffect(() => {
     // Fetch cities on load
-    fetch('http://localhost:5000/api/cities')
+    fetch('https://crimesite-backend.onrender.com/api/cities')
       .then(res => res.json())
       .then(data => {
         if(data && Array.isArray(data) && data.length > 0){
@@ -43,7 +43,7 @@ function App() {
     setLoading(true);
     
     try {
-      const res = await fetch('http://localhost:5000/api/predict', {
+      const res = await fetch('https://crimesite-backend.onrender.com/api/predict', {
         method: 'POST',
         headers: { 'Content-Type': 'application/json' },
         body: JSON.stringify({ city_id: cityId, hour, minute, ampm })
